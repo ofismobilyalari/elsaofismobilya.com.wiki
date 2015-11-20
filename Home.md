@@ -15,4 +15,4 @@ Tekonolojinin gelişmesi sürecinde modern tesislerde imal edilen [ofis mobilyal
 * [Konferans Koltukları](https://www.elsaofismobilya.com/ofis-koltuklari/konferans-sinema-koltuklari/) - Kolçaklı, yazı tablalı konferans koltuğu ve sinema koltukları.
 * [Ofis Dolapları](https://www.elsaofismobilya.com/dosya-soyunma-dolaplari/) - Kapaklı, raflı dosya dolabı ve evrak dolabı çeşitleri.
 * [Çelik Soyunma Dolapları](https://www.elsaofismobilya.com/dosya-soyunma-dolaplari/celik-dolaplar/) - Altılı, dörtlü çelik elbise dolabı ve soyunma dolapları ürünleri.
-* [Call Center Mobilyaları](https://www.elsaofismobilya.com/cagri-merkezi-mobilyalari/) - Aliminyum veya ahşap seperasyonlu, ses izalasyonlu çağrı merkezi mobilyaları.
+* [Call Center Mobilyaları](https://www.elsaofismobilya.com/cagri-merkezi-mobilyalari/) - Aliminyum seperasyonlu, ses izalasyonlu çağrı merkezi mobilyaları.
