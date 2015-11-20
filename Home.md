@@ -6,7 +6,7 @@ Tekonolojinin gelişmesi sürecinde modern tesislerde imal edilen [ofis mobilyal
 ## Mobilya Ürün Grupları
 ***
 * [Ofis Masaları](https://www.elsaofismobilya.com/ofis-mobilyalari/calisma-masalari/) - Ahşap çalışma, şef, müdür, grup masası mobilyaları.
-* [Ofis Sandalyeleri](https://www.elsaofismobilya.com/ofis-koltuklari/) - Büro için makam yönetici, şef, müdür, kolçaklı tekerli koltuk çeşitleri.
+* [Ofis Sandalyeleri](https://www.elsaofismobilya.com/ofis-koltuklari/) - Büro makam yönetici, şef, müdür, kolçaklı tekerli koltuk çeşitleri.
 * [Makam Takımları](https://www.elsaofismobilya.com/ofis-mobilyalari/yonetici-makam-masalari/) - Modern, klasik makam takımları ve yönetici masası modelleri.
 * [Fileli Koltuk](https://www.elsaofismobilya.com/fileli-ofis-koltuklari/) - Ergonomik yeni model fileli ofis koltukları ve büro sandalyeleri.
 * [Ofis Kanepeleri](https://www.elsaofismobilya.com/ofis-koltuklari/buro-kanepeleri/) - Deri kumaş konforlu kanepe takımları, büro kanepe koltukları.
