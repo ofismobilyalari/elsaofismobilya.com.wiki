@@ -5,7 +5,7 @@ Tekonolojinin gelişmesi sürecinde modern tesislerde imal edilen [ofis mobilyal
 
 ## Mobilya Ürün Grupları
 ***
-* [https://www.elsaofismobilya.com/ofis-mobilyalari/calisma-masalari/](Ofis Masaları)
+* [Ofis Masaları](https://www.elsaofismobilya.com/ofis-mobilyalari/calisma-masalari/)
 * [Ofis Sandalyeleri](https://www.elsaofismobilya.com/ofis-koltuklari/)
 * [Makam Takımları](https://www.elsaofismobilya.com/ofis-mobilyalari/yonetici-makam-masalari/)
 * [Fileli Koltuk](https://www.elsaofismobilya.com/fileli-ofis-koltuklari/)
